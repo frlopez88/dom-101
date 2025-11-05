@@ -1,0 +1,9 @@
+body{
+    background-color: #0d0d0d;
+    color: aliceblue;
+    margin: 20px;
+}
+
+.button_calc {
+    width: 49%;
+}
